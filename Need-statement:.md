@@ -1,0 +1,1 @@
+There is a need for a portable and low-cost agricultural machine to efficiently sort fruits by size after harvesting, reducing manual labor and saving time for farmers.
