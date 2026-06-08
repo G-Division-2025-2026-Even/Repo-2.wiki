@@ -1,4 +1,4 @@
-#7.1 MOTOR SIZING CALCULATIONS
+# 7.1 MOTOR SIZING CALCULATIONS
 ### Conveyer motor
 <img width="1202" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a66cb9e-10e0-4c61-8fdc-92dacc188487" />
 
